@@ -3,7 +3,9 @@
 "name": "flooding_311",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "features": [
-{ "type": "Feature", "properties": { "created_date": "2026-12-26T22:37:11Z", "closed_date": null, "agency": "DEP", "descriptor": "Backup" }, "geometry": { "type": "Point", "coordinates": [ -73.889918855169995, 40.720493776955003 ] } },
+{ "type": "Feature", "properties": { "created_date": "2026-12-27T14:52:57Z", "closed_date": null, "agency": "DEP", "descriptor": "Backup" }, "geometry": { "type": "Point", "coordinates": [ -73.952348523077006, 40.744605296254001 ] } },
+{ "type": "Feature", "properties": { "created_date": "2026-12-27T08:53:37Z", "closed_date": "2026-12-27T09:01:00Z", "agency": "DEP", "descriptor": "Manhole Overflow" }, "geometry": { "type": "Point", "coordinates": [ -73.952068662623006, 40.742338016094997 ] } },
+{ "type": "Feature", "properties": { "created_date": "2026-12-26T22:37:11Z", "closed_date": "2026-12-27T00:50:00Z", "agency": "DEP", "descriptor": "Backup" }, "geometry": { "type": "Point", "coordinates": [ -73.889918855169995, 40.720493776955003 ] } },
 { "type": "Feature", "properties": { "created_date": "2026-12-26T10:21:16Z", "closed_date": null, "agency": "DEP", "descriptor": "Flooding on Street" }, "geometry": { "type": "Point", "coordinates": [ -73.888875371116001, 40.731850587399002 ] } },
 { "type": "Feature", "properties": { "created_date": "2026-12-25T09:53:17Z", "closed_date": null, "agency": "DEP", "descriptor": "Catch Basin Clogged" }, "geometry": { "type": "Point", "coordinates": [ -73.944788409823005, 40.748400653719997 ] } },
 { "type": "Feature", "properties": { "created_date": "2026-12-24T19:33:47Z", "closed_date": null, "agency": "DEP", "descriptor": "Catch Basin Clogged" }, "geometry": { "type": "Point", "coordinates": [ -73.902777247458999, 40.746986755499002 ] } },
